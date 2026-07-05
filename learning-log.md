@@ -16,4 +16,8 @@ I'm learning Git and version control to track my work.
 - Learn branching and merging
 - Push my work to GitHub
 
+<<<<<<< HEAD
 - Master branch update is here!
+=======
+git checkout add-resources
+>>>>>>> add-resources
